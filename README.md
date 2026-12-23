@@ -11,7 +11,7 @@ ranked 1v1 or 2v2 from 2024 or newer, and every player in it was Supersonic Lege
 <!-- replays as files: begin -->
 ## All replays in one zip
 
-The replays are also here as ordinary files (6,131 of 21,983 so far), in the folder [replays](replays/README.md). To get everything at once, press the green **Code** button at the top of this page, then **Download ZIP**. The replays are 4.9 GB unpacked.
+The replays are also here as ordinary files (6,740 of 21,983 so far), in the folder [replays](replays/README.md). To get everything at once, press the green **Code** button at the top of this page, then **Download ZIP**. The replays are 5.4 GB unpacked.
 <!-- replays as files: end -->
 
 ## Thank you, Rolv and Auro
