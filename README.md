@@ -8,6 +8,12 @@ ranked 1v1 or 2v2 from 2024 or newer, and every player in it was Supersonic Lege
 | 1v1 | 10,211 | 8.1 GB |
 | 2v2 | 11,772 | 13.7 GB |
 
+<!-- replays as files: begin -->
+## All replays in one zip
+
+The replays are also here as ordinary files (20 of 21,983 so far), in the folder [replays](replays/README.md). To get everything at once, press the green **Code** button at the top of this page, then **Download ZIP**. The replays are 16.1 MB unpacked.
+<!-- replays as files: end -->
+
 ## Thank you, Rolv and Auro
 
 - **Rolv Arild** made the [High-Level Rocket League Replay Dataset](https://www.kaggle.com/datasets/rolvarild/high-level-rocket-league-replay-dataset). 16,202 of these games were picked from it (6,671 1v1, 9,531 2v2).
