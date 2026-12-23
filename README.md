@@ -50,11 +50,6 @@ is about 500 MB of ordinary `.replay` files.
 A replay file holds the names and platform account ids of the players in it, the same as when you download it from
 ballchasing.com. We added nothing about anyone, and `replays.csv` has no names in it.
 
-## Want a game taken out?
-
-[Open an issue](https://github.com/AverageCoderx/NitroLearn-replays/issues) with the link or id of the replay, and we will take it out. You do
-not have to give a reason.
-
 ## Rights
 
 We claim no rights over these replays and give no licence for them: the games belong to the people who played and
