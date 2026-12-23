@@ -1,9 +1,9 @@
 # SSL replays: 1v1 and 2v2
 
-2,433 Rocket League replays from the very top of ranked, as ordinary `.replay` files. Every player in every game was
+3,049 Rocket League replays from the very top of ranked, as ordinary `.replay` files. Every player in every game was
 Supersonic Legend (SSL). Use them to teach a bot, or to study how the best play.
 
-**Still being uploaded: 2,433 of 21,983 replays are here so far.**
+**Still being uploaded: 3,049 of 21,983 replays are here so far.**
 
 ## How to download them all
 
@@ -15,7 +15,7 @@ Or, from the top of [this project's page](https://github.com/AverageCoderx/Nitro
 2. Press **Download ZIP**.
 3. When it is done, right-click the zip and choose **Extract All**.
 
-You need no account and no other program. The replays are 2.0 GB unpacked, and the zip is a little smaller, so make sure
+You need no account and no other program. The replays are 2.4 GB unpacked, and the zip is a little smaller, so make sure
 your disk has room for both. Your browser cannot show how long the download still takes, and if it is cut off it
 starts again from the beginning.
 
@@ -31,7 +31,7 @@ League bots, and can also download these replays for you in smaller pieces.
 
 ## Thank you, Rolv and Auro
 
-- **Rolv Arild** made the [High-Level Rocket League Replay Dataset](https://www.kaggle.com/datasets/rolvarild/high-level-rocket-league-replay-dataset). 2,433 of these games were picked from it (2,433 1v1, 0 2v2).
+- **Rolv Arild** made the [High-Level Rocket League Replay Dataset](https://www.kaggle.com/datasets/rolvarild/high-level-rocket-league-replay-dataset). 3,049 of these games were picked from it (3,049 1v1, 0 2v2).
 - **Auro** collected the SSL duels and doubles sets. 0 of these games come from them (0 1v1, 0 2v2).
 
 The games come from [ballchasing.com](https://ballchasing.com), where players share their replays.
